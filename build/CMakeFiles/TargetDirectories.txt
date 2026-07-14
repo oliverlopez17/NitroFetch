@@ -1,0 +1,3 @@
+/home/cherys/NitroFetch/build/CMakeFiles/nitrofetch.dir
+/home/cherys/NitroFetch/build/CMakeFiles/edit_cache.dir
+/home/cherys/NitroFetch/build/CMakeFiles/rebuild_cache.dir

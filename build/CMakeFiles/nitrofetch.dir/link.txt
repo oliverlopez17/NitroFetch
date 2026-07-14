@@ -1,0 +1,1 @@
+/usr/bin/c++ CMakeFiles/nitrofetch.dir/src/main.cpp.o CMakeFiles/nitrofetch.dir/src/Renderer.cpp.o CMakeFiles/nitrofetch.dir/src/Road.cpp.o -o nitrofetch  -lncurses 
