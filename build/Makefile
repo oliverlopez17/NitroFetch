@@ -129,6 +129,54 @@ nitrofetch/fast:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/nitrofetch.dir/build.make CMakeFiles/nitrofetch.dir/build
 .PHONY : nitrofetch/fast
 
+src/Engine.o: src/Engine.cpp.o
+.PHONY : src/Engine.o
+
+# target to build an object file
+src/Engine.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/nitrofetch.dir/build.make CMakeFiles/nitrofetch.dir/src/Engine.cpp.o
+.PHONY : src/Engine.cpp.o
+
+src/Engine.i: src/Engine.cpp.i
+.PHONY : src/Engine.i
+
+# target to preprocess a source file
+src/Engine.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/nitrofetch.dir/build.make CMakeFiles/nitrofetch.dir/src/Engine.cpp.i
+.PHONY : src/Engine.cpp.i
+
+src/Engine.s: src/Engine.cpp.s
+.PHONY : src/Engine.s
+
+# target to generate assembly for a file
+src/Engine.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/nitrofetch.dir/build.make CMakeFiles/nitrofetch.dir/src/Engine.cpp.s
+.PHONY : src/Engine.cpp.s
+
+src/MatrixRain.o: src/MatrixRain.cpp.o
+.PHONY : src/MatrixRain.o
+
+# target to build an object file
+src/MatrixRain.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/nitrofetch.dir/build.make CMakeFiles/nitrofetch.dir/src/MatrixRain.cpp.o
+.PHONY : src/MatrixRain.cpp.o
+
+src/MatrixRain.i: src/MatrixRain.cpp.i
+.PHONY : src/MatrixRain.i
+
+# target to preprocess a source file
+src/MatrixRain.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/nitrofetch.dir/build.make CMakeFiles/nitrofetch.dir/src/MatrixRain.cpp.i
+.PHONY : src/MatrixRain.cpp.i
+
+src/MatrixRain.s: src/MatrixRain.cpp.s
+.PHONY : src/MatrixRain.s
+
+# target to generate assembly for a file
+src/MatrixRain.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/nitrofetch.dir/build.make CMakeFiles/nitrofetch.dir/src/MatrixRain.cpp.s
+.PHONY : src/MatrixRain.cpp.s
+
 src/Renderer.o: src/Renderer.cpp.o
 .PHONY : src/Renderer.o
 
@@ -210,6 +258,12 @@ help:
 	@echo "... edit_cache"
 	@echo "... rebuild_cache"
 	@echo "... nitrofetch"
+	@echo "... src/Engine.o"
+	@echo "... src/Engine.i"
+	@echo "... src/Engine.s"
+	@echo "... src/MatrixRain.o"
+	@echo "... src/MatrixRain.i"
+	@echo "... src/MatrixRain.s"
 	@echo "... src/Renderer.o"
 	@echo "... src/Renderer.i"
 	@echo "... src/Renderer.s"

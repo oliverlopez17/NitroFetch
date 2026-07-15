@@ -8,6 +8,8 @@ set(CMAKE_DEPENDS_LANGUAGES
 
 # The set of dependency files which are needed:
 set(CMAKE_DEPENDS_DEPENDENCY_FILES
+  "/home/cherys/NitroFetch/src/Engine.cpp" "CMakeFiles/nitrofetch.dir/src/Engine.cpp.o" "gcc" "CMakeFiles/nitrofetch.dir/src/Engine.cpp.o.d"
+  "/home/cherys/NitroFetch/src/MatrixRain.cpp" "CMakeFiles/nitrofetch.dir/src/MatrixRain.cpp.o" "gcc" "CMakeFiles/nitrofetch.dir/src/MatrixRain.cpp.o.d"
   "/home/cherys/NitroFetch/src/Renderer.cpp" "CMakeFiles/nitrofetch.dir/src/Renderer.cpp.o" "gcc" "CMakeFiles/nitrofetch.dir/src/Renderer.cpp.o.d"
   "/home/cherys/NitroFetch/src/Road.cpp" "CMakeFiles/nitrofetch.dir/src/Road.cpp.o" "gcc" "CMakeFiles/nitrofetch.dir/src/Road.cpp.o.d"
   "/home/cherys/NitroFetch/src/main.cpp" "CMakeFiles/nitrofetch.dir/src/main.cpp.o" "gcc" "CMakeFiles/nitrofetch.dir/src/main.cpp.o.d"
